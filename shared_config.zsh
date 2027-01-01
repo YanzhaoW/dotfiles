@@ -55,3 +55,6 @@ export CMAKE_EXPORT_COMPILE_COMMANDS=ON
 
 export PATH
 typeset -U path
+
+# Command alias:
+alias htop='htop -u "$USER" --sort-key=PERCENT_CPU'
